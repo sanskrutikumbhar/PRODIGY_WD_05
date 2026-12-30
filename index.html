@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="weather-box">
+        <h1>Weather App</h1>
+        <p>Check the weather in your city</p>
+
+        <div class="search">
+            <input type="text" id="city" placeholder="Enter city name">
+            <button onclick="getWeather()">Search</button>
+        </div>
+
+        <button class="location-btn" onclick="getLocationWeather()">Use My Location</button>
+
+        <div id="result">
+            <h2 id="place">Weather Details</h2>
+            <div id="icon">🌤️</div>
+            <h2 id="temperature">-- °C</h2>
+            <p id="condition">Search for a city to see its weather.</p>
+            <p id="extra"></p>
+        </div>
+
+        <p id="error"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
